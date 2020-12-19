@@ -18,20 +18,14 @@ The following routes, defined in App, will render components between SideBar and
 * `/signup`
   * `SessionForm`
 
-* `/questions`
-  * `QuestionIndex`
-    * `QuestionIndexItem`
+* `/goals`
+  * `GoalsIndex`
+    * `GoalsIndexItem`
 
-* `/questions/ask`
-  * `QuestionForm`
+* `/goals`
+  * `GoalsForm`
 
-* `/users/:userId/profile`
-  * `ProfileComponent`
-  * `UserQuestionIndex`
-    * `UserQuestionItem`
-
-* `/users/:userId/edit`
-  * `ProfileForm`
-
-* `/tags`
-  * `TagComponent`
+* `/comments/:goalId`
+  * `CommentComponent`
+  * `CommentIndex`
+    * `CommentIndexItem`
