@@ -44,12 +44,13 @@
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | goal_id       | integer       | not null, indexed          |
+| user_id       | integer       | not null, indexed          |
 | description   | string        | not null                   |
 | created_date  | datetime      | not null                   |
 | updated_date  | datetime      | not null                   |
 
-* index on **`question_id`**
-* index on **`answerer_id`**
+* index on **`goal_id`**
+* index on **`user_id`**
 * **`goal_id`** references **`goal`**
 * **`user_id`** references **`users`**
 
